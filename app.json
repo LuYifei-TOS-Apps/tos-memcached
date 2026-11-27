@@ -1,0 +1,33 @@
+{
+  "id": "memcached",
+  "recipe": "memcached-v1",
+  "version": "1.6.45.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-memcached#readme",
+  "official": "https://memcached.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Memcached",
+      "auth": "Memcached contributors",
+      "descript": "Store and retrieve temporary key-value data through an authenticated in-memory cache.",
+      "important": "Use a Memcached client with binary SASL support on port 19272. See the guide for the generated login.",
+      "release_note": "Initial TOS package based on Memcached 1.6.45."
+    },
+    "zh-cn": {
+      "name": "Memcached",
+      "auth": "Memcached 贡献者",
+      "descript": "通过带身份验证的内存缓存存取临时键值数据。",
+      "important": "使用支持二进制 SASL 的 Memcached 客户端连接 19272 端口。初始登录凭据见使用说明。",
+      "release_note": "基于 Memcached 1.6.45 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Memcached",
+      "auth": "Memcached 貢獻者",
+      "descript": "透過具身分驗證的記憶體快取存取暫存鍵值資料。",
+      "important": "使用支援二進位 SASL 的 Memcached 用戶端連接 19272 連接埠。初始登入憑證請參閱使用說明。",
+      "release_note": "以 Memcached 1.6.45 為基礎的首個 TOS 版本。"
+    }
+  }
+}

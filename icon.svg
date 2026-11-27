@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Memcached">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#224357"/>
+  <rect x="64" y="78" width="128" height="100" rx="17" fill="none" stroke="#d6edf0" stroke-width="10"/>
+  <path d="M91 78V58m37 20V58m37 20V58m-74 120v20m37-20v20m37-20v20" fill="none" stroke="#d6edf0" stroke-linecap="round" stroke-width="9"/>
+  <path d="m134 96-28 37h22l-5 28 27-39h-21z" fill="#80c8af"/>
+</svg>
